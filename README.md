@@ -51,7 +51,7 @@ E-mail : rafaelterssetti@gmail.com
     alt="Pandas" 
     title="Pandas"
     width="30px" 
-    style="padding-right: 10px;" 
+    style="padding-right: 10px; background-color: white; padding: 3px; border-radius: 4px;" 
     src= "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original-wordmark.svg"
 />
 
